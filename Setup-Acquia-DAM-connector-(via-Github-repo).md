@@ -1,5 +1,3 @@
-# Setup Acquia connector
-
 This page contains all information needed to setup Acquia connector from Github in your environment
 
 ## Setup repository
