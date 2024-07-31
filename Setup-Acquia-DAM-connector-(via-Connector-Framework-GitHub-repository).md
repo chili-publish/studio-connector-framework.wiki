@@ -82,6 +82,10 @@ To be able properly work with connector authentication configuration is required
 - `oAuth2AuthorizationCode` (aka. User Impersonation) [recommended for Studio integration - `browser` authorization usage]
 - `oAuth2ResourceOwnerPassword` [recommended for output generation - `server` authorization usage]
 
+```bash
+connector-cli set-auth src/connectors/acquia ...
+```
+
 IMPORTANT: 
  - For `oAuth2ResourceOwnerPassword` you should specify `bodyFormat` as `applicationJson` to work properly
  - For `oAuth2AuthorizationCode` you should provide `specCustomization` with following values:
