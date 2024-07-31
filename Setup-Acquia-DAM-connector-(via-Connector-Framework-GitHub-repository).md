@@ -56,7 +56,7 @@ connector-cli publish src/connectors/acquia \
    -b https://<ENVIRONMENT NAME>.chili-publish-sandbox.online/grafx \
    -e <ENVIRONMENT NAME> \
    -ro BASE_URL=https://api.widencollective.com \
-   -ro PREVIEW_BASE_URL https://<sitename>.widen.com \
+   -ro PREVIEW_BASE_URL=https://<sitename>.widen.com \
    --proxyOption.allowedDomains api.widencollective.com \
    --proxyOption.allowedDomains <sitename>.widen.com \
 ```
